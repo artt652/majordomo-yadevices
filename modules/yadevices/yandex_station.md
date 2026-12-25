@@ -19,7 +19,7 @@
 | `modules/app_player/addons/yastation.addon.php` | Тип плеера `yastation` |
 | `modules/terminals/yandex_station_glagol.inc.php` | Отправка звука и музыки на станцию через YaDevices |
 | `modules/terminals/yandex_station_lang.inc.php` | Загрузка переводов |
-| `languages/yandex_station_default.php`, `yandex_station_ru.php`, `yandex_station_ua.php` | Тексты (язык берётся из настроек сайта) |
+| `languages/yandex_station_default.php`, `yandex_station_ru.php` | Тексты (язык берётся из настроек сайта) |
 
 ## Настройка
 
